@@ -1,4 +1,3 @@
-# API Reference
 This page contains the API reference for the `Hibzz.DevMenu` package for Unity. It shows all the public classes, methods, properties, and events that are available for use in your scripts.
 
 ## DevMenu
